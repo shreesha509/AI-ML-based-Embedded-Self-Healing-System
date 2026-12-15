@@ -483,13 +483,14 @@ The combination of MATLAB-based model development, ESP32 edge inference, FreeRTO
 
 ---
 
-## Author
+## Authors
 
-**Shreesha Kumar P**
+- **Shreesha Kumar P**
+- **Raksha G H**
+- **Poorvi Dambal**
 
 B.E. Electronics and Communication Engineering
 
-GitHub: [@shreesha509](https://github.com/shreesha509)
-
 **Project Repository:**  
 [AI-ML-Based Embedded Self-Healing System](https://github.com/shreesha509/AI-ML-based-Embedded-Self-Healing-System)
+
